@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Task Tracker</title>
+</head>
+<body>
+   <h1>Task Tracker</h1>
+   <p>Status: Initial Setup</p>
+</body>
+</html>
